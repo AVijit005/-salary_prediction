@@ -1,0 +1,27 @@
+# 1. Tabular Data Manipulation & Dataframe Operations (Parts A, B, C, D, E)
+pandas
+
+# 2. High-Performance Numerical Computing & Array Math (Parts A, B, C, D)
+numpy
+
+# 3. Data Visualization & Static Chart Rendering (Part B)
+matplotlib
+
+# 4. Statistical Data Visualization & Heatmaps/Boxplots (Part B)
+seaborn
+
+# 5. Machine Learning Algorithms & Evaluation Metrics (Parts C & D)
+#    (Linear Regression, Decision Tree, Random Forest, LabelEncoder, train_test_split, R², MAE, MSE)
+scikit-learn
+
+# 6. Interactive HR Web Dashboard & UI Framework (Part E)
+streamlit
+
+# 7. Model Serialization & Export/Import (.pkl files) (Parts C, D, E)
+joblib
+
+# 8. Interactive Notebook Environment for Step-by-Step Code Demo (Parts A–D)
+notebook
+
+# 9. Python Jupyter Kernel Execution Engine (Parts A–D)
+ipykernel
